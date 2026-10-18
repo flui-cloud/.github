@@ -31,9 +31,9 @@ Update this table whenever a new repo joins the org or changes profile.
 | Repository | Visibility | Profile | Notes |
 |---|---|---|---|
 | `flui-cloud/flui-spec` | public | Library | First and reference application of the policy. |
-| `flui-cloud/flui.api` | private (today) | Application *(when public)* | AGPL-3.0, custom Flui Strict-style gate would be too painful given existing surface. |
-| `flui-cloud/flui.dashboard` | private (today) | Application *(when public)* | Same as `flui.api`. |
-| `flui-cloud/flui-template-*` (×10) | public | Template | Examples for users; no Sonar noise. Test suite + lint in CI is enough. |
+| `flui-cloud/flui-core` | public | Application | AGPL-3.0, custom Flui Strict-style gate would be too painful given existing surface. |
+| `flui-cloud/flui-dashboard` | public | Application | Same as `flui-core`. |
+| `flui-cloud/flui-template-*` (×13) | public | Template | Examples for users; no Sonar noise. Test suite + lint in CI is enough. |
 | `flui-cloud/.github` | public | Template | Documentation only, no code. |
 
 ## SonarCloud setup checklist (per repo)

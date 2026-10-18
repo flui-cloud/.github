@@ -3,6 +3,6 @@ contact_links:
   - name: Security vulnerability
     url: https://github.com/flui-cloud/.github/blob/main/SECURITY.md
     about: Please report security issues privately, not via public issues.
-  - name: Question or design discussion
-    url: https://github.com/flui-cloud/discussions
-    about: Use GitHub Discussions for open-ended questions and design topics.
+  - name: Documentation
+    url: https://docs.flui.cloud
+    about: Guides and concepts. Still stuck? Open a bug report or a feature request here.

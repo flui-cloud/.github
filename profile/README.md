@@ -1,51 +1,51 @@
-# Flui Cloud
- 
-**The platform layer on top of your cloud provider.**
- 
-Flui is an open source platform for running applications. It sits on top of your cloud provider and gives you one way to operate every cloud it supports — the capabilities your provider doesn't ship, and the freedom to grow without rewriting your platform.
- 
-You bring a credential for one of the integrated cloud providers. `flui env create` returns, about five minutes later, an environment ready to host applications: cluster, ingress, TLS, identity, observability, dashboard — already wired in, driven through the same CLI as the applications themselves.
- 
-You stay the operator. The servers, the IPs, the data, the kubeconfig — all yours. Move between providers by re-provisioning under a different credential, or run parallel workloads on different providers at the same time.
- 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/flui-cloud/.github/main/profile/flui-mark.svg" alt="Flui" width="80">
+</p>
+
+<h3 align="center">Build your cloud platform on the providers you choose, and on servers you own.</h3>
+
+<p align="center">
+  <a href="https://flui.cloud">Website</a> ·
+  <a href="https://flui.cloud/#install">Install</a> ·
+  <a href="https://docs.flui.cloud">Docs</a> ·
+  <a href="https://github.com/flui-cloud/flui-core">flui-core</a>
+</p>
+
+Flui turns regional cloud providers and servers you own into one cloud platform. It creates the servers, the private network, the firewall and the certificates, then runs your applications with observability, autoscaling and managed databases built in. You drive it from a dashboard, a CLI or an AI agent, and you never need to know Kubernetes.
+
+Everything runs on infrastructure you own, and every component is open source. Supported today: Hetzner, Scaleway, OVHcloud and any Linux server you can reach over SSH.
+
+If Flui is useful to you, a ⭐ on [flui-core](https://github.com/flui-cloud/flui-core) helps other people find it.
+
 ## Where to start
- 
+
 | If you want to... | Go to |
 | --- | --- |
-| **Understand what Flui is** | [docs.flui.cloud](https://docs.flui.cloud) |
-| **Try Flui** — install the CLI, create a cluster, deploy an app | [docs.flui.cloud → Getting started](https://docs.flui.cloud/cli/getting-started/) |
-| **Self-host the control plane** | [`flui-cloud/core`](https://github.com/flui-cloud/core) |
-| **Read the manifest spec** | [`flui-cloud/flui-spec`](https://github.com/flui-cloud/flui-spec) |
-| **Contribute** | [`CONTRIBUTING.md`](https://github.com/flui-cloud/.github/blob/main/CONTRIBUTING.md) |
- 
-## Main repositories
- 
-- [`core`](https://github.com/flui-cloud/core) — API and CLI. The control plane that orchestrates clusters, builds and deploys. **AGPL-3.0**.
-- [`dashboard`](https://github.com/flui-cloud/dashboard) — Web UI counterpart to the CLI, built with Angular. **AGPL-3.0**.
-- [`flui-spec`](https://github.com/flui-cloud/flui-spec) — open specification of the `flui.yaml` manifest. Published to npm as [`@flui-cloud/spec`](https://www.npmjs.com/package/@flui-cloud/spec), embeddable in third-party tooling. **Apache-2.0**.
-- [`bootstrap-scripts`](https://github.com/flui-cloud/bootstrap-scripts) — cloud-init scripts used by `flui` to provision masters and workers. **AGPL-3.0**.
-Framework templates live under [`flui-template-*`](https://github.com/orgs/flui-cloud/repositories?q=flui-template) — Next.js, Nuxt, Angular, SvelteKit, Astro, NestJS, Spring Boot, Django, FastAPI, ASP.NET Core and a generic one. They are discovered automatically by `flui template create`.
- 
-## Project status
- 
-Flui is in **alpha**. Functional, self-hostable, and actively developed. Not yet recommended for production while security hardening and the second wave of provider integrations land.
- 
-Shipped capabilities and the current roadmap live on [flui.cloud](https://flui.cloud/#roadmap).
- 
+| Install Flui | [flui.cloud/#install](https://flui.cloud/#install) |
+| Understand how it works | [docs.flui.cloud](https://docs.flui.cloud) |
+| Describe an application | [`flui-spec`](https://github.com/flui-cloud/flui-spec) |
+| Report a bug or ask a question | [flui-core issues](https://github.com/flui-cloud/flui-core/issues) |
+
+## Repositories
+
+- [`flui-core`](https://github.com/flui-cloud/flui-core): the API and the `flui` CLI. **AGPL-3.0**
+- [`flui-dashboard`](https://github.com/flui-cloud/flui-dashboard): the web dashboard. **AGPL-3.0**
+- [`flui-spec`](https://github.com/flui-cloud/flui-spec): the open specification of `flui.yaml`, published to npm as [`@flui-cloud/spec`](https://www.npmjs.com/package/@flui-cloud/spec). **Apache-2.0**
+- [`bootstrap-scripts`](https://github.com/flui-cloud/bootstrap-scripts): what gets installed on each server. **AGPL-3.0**
+- [`flui-demo-app`](https://github.com/flui-cloud/flui-demo-app): a small app with Postgres, Redis and NATS, described in one `flui.yaml`. **MIT**
+
+Framework templates live in the [`flui-template-*`](https://github.com/orgs/flui-cloud/repositories?q=flui-template) repositories: Next.js, Nuxt, Angular, SvelteKit, Astro, Vue, VitePress, NestJS, Spring Boot, Django, FastAPI, ASP.NET Core and a generic Node.js one. `flui app init <framework>` copies one into your project.
+
+## Status
+
+Flui is in **alpha** and moves fast. It runs real workloads every day, and things will still change before 1.0.
+
 ## Licensing
- 
-The platform components (`core`, `dashboard`, `bootstrap-scripts`) ship under **AGPL-3.0-or-later** — free to self-host, free to modify; redistribution of modified versions over a network requires sharing the source under the same terms.
- 
-The manifest specification (`flui-spec`) and the framework templates ship under permissive licenses (Apache-2.0 / MIT) so they can be embedded in proprietary tooling without obligation. The split is deliberate: the platform stays in the commons, the contract your applications speak stays free to adopt anywhere.
- 
-## Maintainer
- 
-Flui is developed and maintained by Dawit Abate Woldeamanuel, from Italy. Contributions, integrations, and partnerships are welcome.
- 
-## Contributing and community
- 
-See [`CONTRIBUTING.md`](https://github.com/flui-cloud/.github/blob/main/CONTRIBUTING.md) for the shared workflow across every project in this org, and [`CODE_OF_CONDUCT.md`](https://github.com/flui-cloud/.github/blob/main/CODE_OF_CONDUCT.md) for the rules of the road.
- 
-Bug reports and feature requests go on the repository that owns the code; if you don't know which one, open it on [`flui-cloud/core`](https://github.com/flui-cloud/core/issues) and it will be routed.
- 
-Security disclosures: [`security@flui.cloud`](mailto:security@flui.cloud) — please report privately before opening a public issue.
+
+The platform (`flui-core`, `flui-dashboard`, `bootstrap-scripts`) is AGPL-3.0: free to self-host and modify, and if you offer a modified version over a network you share its source. The `flui.yaml` specification is Apache-2.0, so any tool can adopt it.
+
+## Contributing
+
+See [`CONTRIBUTING.md`](https://github.com/flui-cloud/.github/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/flui-cloud/.github/blob/main/CODE_OF_CONDUCT.md). Security issues go privately to [security@flui.cloud](mailto:security@flui.cloud), not to a public issue.
+
+Flui is developed in the open. Contributions of every size are welcome: code, docs, provider integrations, templates and bug reports.
