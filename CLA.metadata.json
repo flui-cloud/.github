@@ -1,0 +1,34 @@
+{
+  "name": {
+    "title": "Full legal name",
+    "type": "string",
+    "githubKey": "name",
+    "required": true
+  },
+  "email": {
+    "title": "Email",
+    "type": "string",
+    "githubKey": "email",
+    "required": true
+  },
+  "rights": {
+    "title": "Rights in your contributions",
+    "description": "See section 5 of the agreement.",
+    "type": {
+      "enum": [
+        "No employer or anyone else has rights to what I contribute.",
+        "My employer has rights to what I contribute and has given permission or waived them."
+      ]
+    },
+    "required": true
+  },
+  "employer": {
+    "title": "Employer, if they have rights to what you contribute",
+    "type": "string"
+  },
+  "agreement": {
+    "title": "I have read and agree to the Flui Individual Contributor License Agreement",
+    "type": "boolean",
+    "required": true
+  }
+}

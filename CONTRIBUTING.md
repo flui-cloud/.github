@@ -73,9 +73,17 @@ issues. Follow the process in [`SECURITY.md`](SECURITY.md).
 
 Each repository declares its own license at the root (`LICENSE` file).
 By submitting a pull request you agree that your contribution is
-licensed under the same license as the repository it targets. We do not
-require a CLA or DCO sign-off; the license terms in each repo govern
-contributions to that repo.
+licensed under the same license as the repository it targets.
+
+[`flui-core`](https://github.com/flui-cloud/flui-core) and
+[`flui-dashboard`](https://github.com/flui-cloud/flui-dashboard) also ask
+you to sign the [Flui Individual Contributor License Agreement](CLA.md)
+once. CLA assistant asks for it on your first pull request; the pull request
+can be merged after you sign. You keep the copyright in your contribution;
+the agreement lets the maintainer offer Flui under other terms as well, and
+commits every version with your contribution to stay available under an
+open-source license. The other repositories do not ask for a CLA or a DCO
+sign-off.
 
 ## Getting help
 

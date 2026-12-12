@@ -84,8 +84,9 @@ Defined once on the SonarCloud org under
 ## Things we explicitly did **not** standardise
 
 - **Conventional Commits** — encouraged, not required.
-- **CLA / DCO** — not required. License terms in each repo govern
-  contributions to that repo.
+- **CLA / DCO** — only `flui-core` and `flui-dashboard` ask for the
+  [CLA](CLA.md), through CLA assistant. Everywhere else the license terms
+  of each repo govern contributions to that repo.
 - **Coverage threshold for the Application profile's overall code** —
   intentionally absent. Pre-existing untested code does not block
   development; only new code is held to a bar.
